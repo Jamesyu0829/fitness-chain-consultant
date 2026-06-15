@@ -1,16 +1,16 @@
 {
   "name": "fitness-chain-consultant",
-  "owner": { "name": "James Yu", "url": "https://github.com/YOUR_GITHUB_HANDLE" },
+  "owner": { "name": "James Yu", "url": "https://github.com/Jamesyu0829" },
   "metadata": { "description": "Marketplace hosting the fitness-chain-consultant skill." },
   "plugins": [
     {
       "name": "fitness-chain-consultant",
       "description": "线下健身/瑜伽/普拉提/SPA 连锁的商业模式与运营效率咨询顾问：开箱自带行业基准，按三阶段交付对标差异表、风险清单、降本测算。",
       "version": "1.0.0",
-      "author": { "name": "James Yu", "url": "https://github.com/YOUR_GITHUB_HANDLE" },
+      "author": { "name": "James Yu", "url": "https://github.com/Jamesyu0829" },
       "source": "./",
       "category": "business",
-      "homepage": "https://github.com/YOUR_GITHUB_HANDLE/fitness-chain-consultant",
+      "homepage": "https://github.com/Jamesyu0829/fitness-chain-consultant",
       "keywords": ["consulting", "fitness", "gym", "yoga", "pilates", "spa", "P&L", "unit-economics", "operations"]
     }
   ]
