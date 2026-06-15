@@ -1,0 +1,70 @@
+<svg viewBox="0 0 920 560" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b1033"/>
+      <stop offset="1" stop-color="#2a1a4a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6E56CF"/>
+      <stop offset="1" stop-color="#9C6BFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="560" rx="20" fill="url(#bg)"/>
+
+  <!-- header -->
+  <text x="44" y="60" fill="#ffffff" font-size="30" font-weight="700">健身连锁随身 CFO</text>
+  <text x="44" y="92" fill="#b9a8e6" font-size="17">上传成本结构，3 分钟拍出对标差异表 · 告诉你利润被谁吃掉、先打哪一刀</text>
+  <rect x="44" y="108" width="120" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- conclusion banner (结论先行) -->
+  <rect x="44" y="132" width="832" height="58" rx="12" fill="#3a2a5e" stroke="#6E56CF" stroke-width="1.5"/>
+  <text x="62" y="158" fill="#9C6BFF" font-size="13" font-weight="700">核心结论（结论先行）</text>
+  <text x="62" y="180" fill="#eee6ff" font-size="15">净利率 4% vs 基准 12% — 病灶：私教渗透率过低（利润引擎缺失），解释了大部分缺口</text>
+
+  <!-- diff table -->
+  <text x="44" y="228" fill="#ffffff" font-size="16" font-weight="700">对标差异表</text>
+  <g font-size="14">
+    <!-- header row -->
+    <rect x="44" y="240" width="500" height="34" fill="#42306b"/>
+    <text x="58" y="262" fill="#cbbdf0">项目</text>
+    <text x="248" y="262" fill="#cbbdf0">我公司</text>
+    <text x="338" y="262" fill="#cbbdf0">基准</text>
+    <text x="430" y="262" fill="#cbbdf0">差异</text>
+    <!-- rows -->
+    <rect x="44" y="274" width="500" height="32" fill="#2c1f4d"/>
+    <text x="58" y="295" fill="#eee6ff">私教/康复</text>
+    <text x="248" y="295" fill="#eee6ff">15%</text>
+    <text x="338" y="295" fill="#eee6ff">40%</text>
+    <text x="430" y="295" fill="#ff7a7a" font-weight="700">−25pt</text>
+
+    <rect x="44" y="306" width="500" height="32" fill="#251a42"/>
+    <text x="58" y="327" fill="#eee6ff">营销获客</text>
+    <text x="248" y="327" fill="#eee6ff">12%</text>
+    <text x="338" y="327" fill="#eee6ff">8%</text>
+    <text x="430" y="327" fill="#ffd27a" font-weight="700">+4pt</text>
+
+    <rect x="44" y="338" width="500" height="32" fill="#2c1f4d"/>
+    <text x="58" y="359" fill="#eee6ff">净利率</text>
+    <text x="248" y="359" fill="#eee6ff">4%</text>
+    <text x="338" y="359" fill="#eee6ff">12%</text>
+    <text x="430" y="359" fill="#ff7a7a" font-weight="700">−8pt</text>
+  </g>
+
+  <!-- right column: methodology chips -->
+  <text x="576" y="228" fill="#ffffff" font-size="16" font-weight="700">方法论内核</text>
+  <g font-size="13" fill="#eee6ff">
+    <rect x="576" y="240" width="300" height="30" rx="15" fill="#42306b"/><text x="592" y="260">假设驱动 · Day-1 Hypothesis</text>
+    <rect x="576" y="278" width="300" height="30" rx="15" fill="#42306b"/><text x="592" y="298">MECE 拆解 · 不重不漏</text>
+    <rect x="576" y="316" width="300" height="30" rx="15" fill="#42306b"/><text x="592" y="336">80/20 · 只打最痛两三刀</text>
+    <rect x="576" y="354" width="300" height="30" rx="15" fill="#42306b"/><text x="592" y="374">证据标注 · 每个判断挂出处</text>
+    <rect x="576" y="392" width="300" height="30" rx="15" fill="#42306b"/><text x="592" y="412">魔鬼代言人 · 交付前自我证伪</text>
+  </g>
+
+  <!-- footer deliverables -->
+  <rect x="44" y="446" width="832" height="76" rx="12" fill="#241838"/>
+  <text x="62" y="474" fill="#9C6BFF" font-size="13" font-weight="700">交付物</text>
+  <text x="62" y="500" fill="#cbbdf0" font-size="14">对标差异表　·　风险清单　·　解决方案路线图　·　KPI 看板　·　降本测算与敏感性分析</text>
+  <text x="62" y="514" fill="#7d6aa6" font-size="11">* 示例为虚构数据，不含任何真实客户信息</text>
+
+  <text x="876" y="500" fill="#6E56CF" font-size="13" font-weight="700" text-anchor="end">垂直 · 健身/瑜伽/SPA 连锁</text>
+</svg>

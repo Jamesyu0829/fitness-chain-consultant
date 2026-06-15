@@ -9,6 +9,9 @@
 ![Cross-runtime](https://img.shields.io/badge/Codex_·_OpenClaw-compatible-blue)
 ![Domain](https://img.shields.io/badge/垂直-健身/瑜伽/SPA连锁-orange)
 ![License](https://img.shields.io/badge/License-MIT-black)
+[![skills.sh](https://img.shields.io/badge/skills.sh-install-6E56CF)](https://skills.sh/b/YOUR_GITHUB_HANDLE/fitness-chain-consultant)
+
+![诊断结果卡示例](assets/showcase.svg)
 
 ---
 
