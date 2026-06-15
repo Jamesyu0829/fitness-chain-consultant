@@ -1,0 +1,7 @@
+# 鲁班打磨时的冻结基线，不随公开 skill 发布
+_baseline/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
